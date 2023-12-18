@@ -23,7 +23,7 @@ El 7 de junio de 2023 el conjunto alemán anunció que estaba cerca de fichar po
 ## Bellingham con el Borussia Dortmund en 2020
 
 Jude Victor William Bellingham
-Stourbridge, Reino Unido29 de junio de 2003 (20 años)
+Stourbridge, Reino Unido 29 de junio de 2003 (20 años)
 Británica
 1,86 m 
 75 kg 
