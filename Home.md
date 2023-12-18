@@ -39,26 +39,22 @@ Centrocampista
 
 Inglaterra
 12 de noviembre de 2020
-27 (2)
+
 
 Birmingham City F. C. (2019-20)Borussia Dortmund (2020-23)Real Madrid C. F. (2023-presente)
   | Plata | Europa 2020 | Fútbol
  
 
-
-
-Plata | Europa 2020 | Fútbol
-
-Jude Bellingham
+### Jude Bellingham
 
 Bellingham con el Borussia Dortmund en 2020
 Datos personales
-Nombre completo	Jude Victor William Bellingham
-Nacimiento	[Stourbridge](https://es.wikipedia.org/wiki/Stourbridge), [Reino Unido](https://es.wikipedia.org/wiki/Reino_Unido)
-29 de junio de 2003 (20 años)
-Nacionalidad(es)	Británica
-Altura	1,86 m
-Peso 75 kg
+Nombre completo	**Jude Victor William Bellingham**
+Nacimiento	**Stourbridge**
+**29 de junio de 2003** (20 años)
+Nacionalidad	**Británica**
+Altura	**1,86 m**
+Peso **75 kg**
 
 ## Carrera deportiva
 Deporte	Fútbol
@@ -80,7 +76,7 @@ Borussia Dortmund (2020-23)
 Real Madrid C. F. (2023-presente)
 
  Medallero
-Plata	Fútbol
+**Plata	Fútbol**
 
 
 
