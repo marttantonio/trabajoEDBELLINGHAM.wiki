@@ -18,9 +18,9 @@ El 7 de junio de 2023 el conjunto alemán anunció que estaba cerca de fichar po
 
 
 
-Jude Bellingham
+# Jude Bellingham
 
-Bellingham con el Borussia Dortmund en 2020
+## Bellingham con el Borussia Dortmund en 2020
 
 Jude Victor William Bellingham
 Stourbridge, Reino Unido29 de junio de 2003 (20 años)
@@ -51,37 +51,36 @@ Plata | Europa 2020 | Fútbol
 
 Jude Bellingham
 
-Bellingham con el [Borussia Dortmund](https://es.wikipedia.org/wiki/Borussia_Dortmund) en 2020
+Bellingham con el Borussia Dortmund en 2020
 Datos personales
 Nombre completo	Jude Victor William Bellingham
 Nacimiento	[Stourbridge](https://es.wikipedia.org/wiki/Stourbridge), [Reino Unido](https://es.wikipedia.org/wiki/Reino_Unido)
 29 de junio de 2003 (20 años)
 Nacionalidad(es)	Británica
-Altura	1,86 [m](https://es.wikipedia.org/wiki/Metro) (6[′](https://es.wikipedia.org/wiki/Pie_(unidad)) 1[″](https://es.wikipedia.org/wiki/Pulgada))[1](https://es.wikipedia.org/wiki/Jude_Bellingham#cite_note-realmadrid-1)​
-Peso	75 [kg](https://es.wikipedia.org/wiki/Kilogramo) (165 [lb](https://es.wikipedia.org/wiki/Libra_(unidad_de_masa)))[1](https://es.wikipedia.org/wiki/Jude_Bellingham#cite_note-realmadrid-1)​
-Carrera deportiva
-Deporte	[Fútbol](https://es.wikipedia.org/wiki/F%C3%BAtbol)
+Altura	1,86 m
+Peso 75 kg
+
+## Carrera deportiva
+Deporte	Fútbol
 Club profesional
 Debut deportivo	2019
-([Birmingham City F. C.](https://es.wikipedia.org/wiki/Birmingham_City_Football_Club))
-Club	[Real Madrid C. F.](https://es.wikipedia.org/wiki/Real_Madrid_Club_de_F%C3%BAtbol)
-Liga	[Primera División de España](https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Espa%C3%B1a)
-Posición	[Centrocampista](https://es.wikipedia.org/wiki/Centrocampista)
-[Dorsal(es)](https://es.wikipedia.org/wiki/Numeraci%C3%B3n_deportiva)	5[1](https://es.wikipedia.org/wiki/Jude_Bellingham#cite_note-realmadrid-1)​
-Goles en clubes	45[2](https://es.wikipedia.org/wiki/Jude_Bellingham#cite_note-2)​
+Birmingham City F. C.
+Club	Real Madrid C. F.
+Liga	Primera División de España
+Posición	Centrocampista
+
+Goles en clubes	45
 Selección nacional
-Selección	Bandera de [Inglaterra](https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Inglaterra) Inglaterra
+Selección Inglaterra
 Debut	12 de noviembre de 2020
-Part. (goles)	27 (2)
-Trayectoria
-[Birmingham City F. C.](https://es.wikipedia.org/wiki/Birmingham_City_Football_Club) (2019-20)
-[Borussia Dortmund](https://es.wikipedia.org/wiki/Borussia_Dortmund) (2020-23)
-[Real Madrid C. F.](https://es.wikipedia.org/wiki/Real_Madrid_Club_de_F%C3%BAtbol) (2023-presente)
-              Medallero[[ocultar]](javascript:toggleNavigationBar(1);)
-[Fútbol](https://es.wikipedia.org/wiki/F%C3%BAtbol) masculino
-Bandera de [Inglaterra](https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Inglaterra) Inglaterra
-[Eurocopa](https://es.wikipedia.org/wiki/Eurocopa)
-Plata	[Europa 2020](https://es.wikipedia.org/wiki/Eurocopa_2020)	Fútbol
+
+## Trayectoria
+Birmingham City F. C.(2019-20)
+Borussia Dortmund (2020-23)
+Real Madrid C. F. (2023-presente)
+
+ Medallero
+Plata	Fútbol
 
 
 
