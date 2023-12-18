@@ -1,5 +1,5 @@
 # Inicios en Birmingham
-![](https://es.wikipedia.org/wiki/Archivo:Jude_Bellingham_2020_(cropped2).jpg)
+![](https://www.record.com.mx/sites/default/files/styles/v2-crop768x433/public/articulos/2023/11/14/jude_lesion_rm.jpg?itok=Pe16a_ln)
 A la edad de 7 años se unió a las categorías inferiores del Birmingham City F. C.  y nada más cumplir los 16, realizó la pretemporada con el primer equipo. El 6 de agosto de 2019, tras tener minutos en el partido que perdieron 3-0 ante el Portsmouth F. C. en la primera ronda de la Copa de la Liga, se convirtió en el jugador más joven en disputar un partido oficial en la historia del club con 16 años y 38 días, superando en 101 días el récord que tenía Trevor Francis desde 1970.  25 días después, al anotar el gol de la victoria ante el Stoke City F. C., también se convirtió en el goleador más precoz en la historia de la entidad.  En el periodo de traspasos de enero de 2020, fue relacionado con varios equipos que jugaban en la Premier League. 
 
 # Borussia Dortmund.
