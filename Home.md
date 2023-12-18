@@ -72,7 +72,7 @@ Real Madrid C. F. (2023-presente)
 
  Medallero
 **Plata	Fútbol**
-
+![](https://imgresizer.eurosport.com/unsafe/1200x0/filters:format(jpeg)/origin-imgresizer.eurosport.com/2023/10/07/3799434-77278608-2560-1440.jpg)
 
 
 
