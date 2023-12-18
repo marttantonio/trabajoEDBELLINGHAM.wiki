@@ -25,8 +25,8 @@ El 7 de junio de 2023 el conjunto alemán anunció que estaba cerca de fichar po
 Jude Victor William Bellingham
 Stourbridge, Reino Unido29 de junio de 2003 (20 años)
 Británica
-1,86 m (6′ 1″)1​
-75 kg (165 lb)1​
+1,86 m 
+75 kg 
 
 Fútbol
 
