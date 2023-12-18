@@ -37,7 +37,7 @@ Inglaterra
 
 
 Birmingham City F. C. (2019-20)Borussia Dortmund (2020-23)Real Madrid C. F. (2023-presente)
-  | Plata | Europa 2020 | Fútbol
+  
  
 
 ### Jude Bellingham
